@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Loan Approval App</title>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h2>Loan Approval Prediction</h2>
+
+    <input id="income" type="number" placeholder="Enter Income">
+    <br><br>
+
+    <input id="loan" type="number" placeholder="Enter Loan Amount">
+    <br><br>
+
+    <input id="credit" type="number" placeholder="Enter Credit (1 or 0)">
+    <br><br>
+
+    <button onclick="predict()">Check Approval</button>
+
+    <!-- GRAPHS -->
+    <div class="graph-container">
+
+        <div class="graph-card">
+            <h3>Loan Approval Status</h3>
+            <canvas id="resultChart"></canvas>
+        </div>
+
+        <div class="graph-card">
+            <h3>Income vs Loan Amount</h3>
+            <canvas id="incomeLoanChart"></canvas>
+        </div>
+
+    </div>
+
+    <!-- JS (MUST BE HERE) -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+
